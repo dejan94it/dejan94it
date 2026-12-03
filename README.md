@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3a3f,100:3fb8af&height=180&section=header&text=Giuseppe%20Dejan%20Lucido&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=AI%20Solution%20Architect%20%C2%B7%20Data%20Scientist&descAlignY=55&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3a3f,100:3fb8af&height=180&section=header&text=Giuseppe%20Dejan%20Lucido&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=AI%20Solutions%20Architect%20%C2%B7%20Data%20Scientist&descAlignY=55&descSize=18" width="100%" />
 
 <p align="center">
   <a href="https://giuseppedejanlucido.it">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3FB8AF&center=true&vCenter=true&width=600&lines=AI+Solution+Architect+%26+Software+Engineer;Data+Science%2C+Machine+Learning%2C+Gen+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3FB8AF&center=true&vCenter=true&width=600&lines=AI+Solutions+Architect+%26+Software+Engineer;Data+Science%2C+Machine+Learning%2C+Gen+AI" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About me
 
-- 👋 **AI Solution Architect & Software Engineer** with deep roots in statistics and data science
+- 👋 **AI Solutions Architect & Software Engineer** with deep roots in statistics and data science
 - 🏗️ I design, build and deploy end-to-end systems: containerized microservices, APIs, data strategies, predictive models and **Agentic AI**
 - 🔬 Co-author of **6+ peer-reviewed papers** in biostatistics, ecology and medicine
 - 🚀 Startup experiences
